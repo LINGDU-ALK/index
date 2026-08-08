@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>一粟粟茶 - B站UP主</title>
+    <style>
+        /* 全局重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            height: 100%;
+            width: 100%;
+            font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+        }
+
+        /* 核心容器：全屏绿色背景 + 内容居中 */
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            width: 100%;
+            /* 这里的绿色选用了一种清新、护眼的抹茶绿/薄荷绿 */
+            background-color: #2ECC71; 
+            color: #FFFFFF;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* 主标题样式 */
+        h1 {
+            font-size: 3rem; /* 大字号 */
+            font-weight: 700;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1); /* 轻微阴影增加质感 */
+        }
+
+        /* 副标题样式 */
+        p.subtitle {
+            font-size: 1.5rem;
+            font-weight: 400;
+            opacity: 0.9; /* 稍微透明一点，形成层级感 */
+            margin-top: 10px;
+        }
+
+        /* 装饰性的小圆点或线条（可选） */
+        .divider {
+            width: 60px;
+            height: 4px;
+            background-color: rgba(255, 255, 255, 0.5);
+            border-radius: 2px;
+            margin: 25px auto;
+        }
+
+        /* 简单的入场动画 */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .content-wrapper {
+            animation: fadeInUp 1s ease-out;
+        }
+
+        /* 移动端适配 */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            p.subtitle {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="content-wrapper">
+            <!-- 第一行：身份介绍 -->
+            <h1>B站UP主：一粟粟茶</h1>
+            
+            <!-- 分割线装饰 -->
+            <div class="divider"></div>
+            
+            <!-- 第二行：询问语 -->
+            <p class="subtitle">有什么可以帮忙的吗？</p>
+        </div>
+    </div>
+
+</body>
+</html>
